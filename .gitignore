@@ -1,0 +1,22 @@
+# Variáveis de ambiente e credenciais
+.env
+
+# Diretórios específicos do projeto
+data/
+images/
+logs/
+
+# Arquivos de Cache e compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambientes Virtuais (caso utilize)
+venv/
+.venv/
+env/
+
+# Arquivos do sistema operacional (opcional, mas recomendado)
+.DS_Store
+Thumbs.db

@@ -1,0 +1,58 @@
+================================================================================
+                    🤖 ROBÔ TECNOFIT - MANUAL DE INSTRUÇÕES 🤖
+================================================================================
+
+Olá, Camila! Este é o manual rápido para utilizar a automação de cadastro de 
+treinos no sistema TecnoFit. Siga os passos abaixo com atenção.
+
+--------------------------------------------------------------------------------
+ PASSO 1: INSTALAÇÃO (FAZER APENAS NA PRIMEIRA VEZ)
+--------------------------------------------------------------------------------
+Antes de usar o robô pela primeira vez, seu computador precisa ter as 
+ferramentas corretas instaladas.
+
+1. Dê um duplo clique no arquivo: "Instalação.bat".
+2. Uma tela preta vai abrir. Ela vai baixar e instalar o Python e todas as 
+   bibliotecas necessárias automaticamente. 
+3. Aguarde até aparecer a mensagem "INSTALAÇÃO CONCLUIDA COM SUCESSO".
+   (Nota: Se o Windows Defender bloquear dizendo que "protegeu o computador", 
+   clique em "Mais informações" e depois em "Executar assim mesmo").
+
+--------------------------------------------------------------------------------
+ PASSO 2: A REGRA DE OURO - A PLANILHA EXCEL
+--------------------------------------------------------------------------------
+Para que o robô não cometa erros, a planilha de Excel de cada aluno precisa 
+seguir EXATAMENTE o padrão do arquivo de exemplo ("Daniel Hrinhevicz.xlsx").
+
+Regras da Planilha:
+1. O NOME DO ARQUIVO Excel deve ser o nome exato do aluno.
+2. O arquivo deve ser salvo dentro da pasta "data".
+3. Os nomes das abas na parte inferior do Excel devem ser: 
+   "Treino A", "Treino B", "Treino C", etc.
+4. As colunas DEVEM ter exatamente os seguintes cabeçalhos (nesta ordem):
+   -> Ordem | Nome do Exercício | Séries | TIPO | Repetições | Peso
+
+Atenção especial à coluna "TIPO":
+- Escreva "REPETICAO" (sem acento) para exercícios contados em repetições.
+- Escreva "MINUTOS" para exercícios medidos pelo tempo (como Prancha).
+
+--------------------------------------------------------------------------------
+ PASSO 3: RODANDO O ROBÔ (DIA A DIA)
+--------------------------------------------------------------------------------
+Com a planilha pronta e salva na pasta "data":
+
+1. Dê um duplo clique no arquivo: "Executar.bat".
+2. O Painel de Controle do robô vai abrir.
+3. Digite o nome do aluno exatamente como está no arquivo Excel.
+4. Clique em "INICIAR LANÇAMENTO".
+
+⚠️ AVISOS IMPORTANTES DURANTE A EXECUÇÃO:
+- O painel vai se esconder sozinho. NÃO mexa no mouse nem no teclado enquanto 
+  o robô estiver trabalhando! Ele precisa do controle do cursor.
+- O robô irá finalizar todo o processo e clicar em "ATIVAR" sozinho.
+- Se precisar parar o robô por emergência, arraste o seu mouse rapidamente 
+  para QUALQUER UM DOS 4 CANTOS extremos do monitor. Isso força a parada.
+
+================================================================================
+Desenvolvido com dedicação para otimizar o seu tempo!
+================================================================================
